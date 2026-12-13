@@ -1,0 +1,11 @@
+{
+  "name": "Roda da Sorte",
+  "short_name": "Roda da Sorte",
+  "description": "Arcade casual de sorte e diversão.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101329",
+  "theme_color": "#101329",
+  "lang": "pt-BR"
+}
