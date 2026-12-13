@@ -1,11 +1,11 @@
 {
-  "name": "Roda da Sorte",
-  "short_name": "Roda da Sorte",
-  "description": "Arcade casual de sorte e diversão.",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#101329",
-  "theme_color": "#101329",
-  "lang": "pt-BR"
+  "name":"Fazendinha Feliz",
+  "short_name":"Fazendinha",
+  "description":"Plante, colha, venda e expanda sua fazenda.",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#edf3e7",
+  "theme_color":"#244b35",
+  "lang":"pt-BR"
 }
