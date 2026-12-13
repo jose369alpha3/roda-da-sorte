@@ -58,6 +58,6 @@ $('sellall').onclick=()=>{Object.keys(s.inventory).forEach(id=>sell(id,s.invento
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===b.dataset.page))});
 render();setInterval(()=>{renderPlots();updateHeader()},1000);
 const tips=['O trigo cresce rápido e é ótimo para começar.','Culturas mais caras demoram mais, mas rendem mais experiência.','Melhorar a irrigação reduz o tempo de todas as plantações.','Não deixe o celeiro lotar: venda antes de colher mais.'];$('tip').textContent=tips[new Date().getDate()%tips.length];
-if('serviceWorker'in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+if('serviceWorker'in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=3',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{}));
 })();
 </script></body></html>
